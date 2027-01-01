@@ -143,14 +143,16 @@ h1{font-size:clamp(36px,9.7vw,51px)}.hero p{margin:18px auto}.cover{min-height:0
 .scene.brush:before{display:none}
 .scene.brush{background:url(img/brush-hair.png) center 55%/cover no-repeat}
 .scene.cover .duo{display:block;z-index:3;position:absolute;right:4%;bottom:4%;width:min(38%,185px);aspect-ratio:1.08;filter:drop-shadow(0 4px 5px #30170955)}
-.duo:after{content:"";position:absolute;inset:0;background:url(img/hero-duo.png) 45.7% 44.4%/141% auto no-repeat;clip-path:polygon(0 6%,1% 4.5%,6% 3.7%,27% 3.2%,51% 3.8%,55% 4.5%,56.2% 6%,56.2% 18%,55% 18.4%,56.4% 20%,56.4% 22%,60.5% 19.6%,61% 15%,59% 14.4%,59% 2.6%,61% 1.4%,76% 0,93% 1%,95.5% 2.5%,95.5% 14.3%,94% 15%,94% 19%,98% 22%,99.6% 25%,100% 94%,99% 97%,95% 98.7%,81% 100%,64% 99.5%,57% 98%,55% 96%,51% 98.4%,37% 99.6%,22% 100%,6% 99%,1% 97%,0 94%,0 20%,1% 18%,0 18%)}
+.duo:before,.duo:after{content:"";position:absolute;bottom:0;background-repeat:no-repeat}
+.duo:before{left:0;width:57%;aspect-ratio:.63;background-image:url(img/balance-clear.png);background-position:center 47%;background-size:244% auto}
+.duo:after{right:0;width:48%;aspect-ratio:.515;background-image:url(img/root-clear.png);background-position:center;background-size:256% auto}
 @media(max-width:760px){.scene.cover:before{top:65%}.scene.cover .duo{width:min(29%,140px)}}
 </style><style>
 .dose.scene .ratio{display:flex;align-items:center;gap:5cqw;margin:8px 0 12px;padding:0}
-.ratio:before{content:"";width:min(21cqw,85px);aspect-ratio:.62;background:url(img/inositol.png) center 47.5%/254% auto no-repeat;border-radius:50% 50% 45% 45% / 3% 3% 5% 5%}
+.ratio:before{content:"";width:min(21cqw,85px);aspect-ratio:.63;background:url(img/balance-clear.png) center 47%/244% auto no-repeat;filter:drop-shadow(0 3px 4px #30170955)}
 </style><style>
 .cards .dose.scene b:not(.ratio){display:flex;align-items:center;white-space:nowrap;margin:8px 0 12px;padding:0}
-.cards .dose.scene b:not(.ratio):before{content:"";width:min(16.5cqw,66px);margin-right:5cqw;aspect-ratio:.485;background:url(img/root-dose.png) center 44.5%/313% auto no-repeat;clip-path:polygon(9% 2%,13% 1%,50% 0,87% 1%,91% 2%,91% 13%,86% 15%,86% 19%,95% 22%,99% 25%,100% 28%,100% 93%,98% 96%,94% 98%,80% 99%,50% 100%,20% 99%,6% 98%,2% 96%,0 93%,0 28%,1% 25%,5% 22%,14% 19%,14% 15%,9% 13%)}
+.cards .dose.scene b:not(.ratio):before{content:"";width:min(17cqw,69px);margin-right:5cqw;aspect-ratio:.515;background:url(img/root-clear.png) center/256% auto no-repeat;filter:drop-shadow(0 3px 4px #30170955)}
 .cards .dose.scene b small{margin-left:.2em;align-self:center;transform:translateY(.28em)}
 </style><style>.cards .card:nth-child(4) .dose.scene:before{display:none}.cards .card:nth-child(4) .dose.scene{background:url(img/white-caps.png) center 38%/cover}.cards .card:nth-child(4) .dose.scene:after{background:linear-gradient(transparent,#261907aa)}</style></head>
 <body id="top"><header><div class="frame"><a class="logo" href="#top">OVANNE</a><a class="btn" href="#system">See the System</a></div></header><main>
